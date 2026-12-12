@@ -1,0 +1,33 @@
+{
+  "name": "pi-hydrogen-elephant",
+  "version": "1.0.0",
+  "description": "Hydrogen-Elephant Pi skill: scope-first Next-Concept workflow modeled on Gemini 4 Hydrogen with Elephant retrieval budgets and Goldfish review handoff.",
+  "license": "MIT",
+  "author": "Leandro Soneja",
+  "homepage": "https://github.com/lcsoneja/pi-hydrogen-elephant#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lcsoneja/pi-hydrogen-elephant.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lcsoneja/pi-hydrogen-elephant/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-skill",
+    "elephant-goldfish",
+    "next-concept",
+    "gemini-hydrogen"
+  ],
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}

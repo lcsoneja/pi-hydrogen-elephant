@@ -1,0 +1,10 @@
+node_modules/
+.pi/
+plan_*.md
+.env
+*.bak*
+auth.json
+models.json
+*.log
+.DS_Store
+Thumbs.db
